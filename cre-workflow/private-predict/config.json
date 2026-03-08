@@ -1,0 +1,18 @@
+{
+  "geminiModel": "gemini-2.0-flash",
+  "openaiModel": "gpt-4o-mini",
+  "geminiApiKey": "SET_VIA_ENV_OR_VAULT",
+  "openaiApiKey": "SET_VIA_ENV_OR_VAULT",
+  "evms": [
+    {
+      "chainSelectorName": "ethereum-testnet-sepolia",
+      "marketAddresses": [
+        "0x1f38938C92545986b96fEA4305C4A2208A8b4D87",
+        "0x0DA3eE89A5FEfD4CffBABE4D8573CE6791bBCf67",
+        "0x4A2C6dA438020B4EA6B279f04338E48989Fab73C"
+      ],
+      "consumerAddress": "0xfef343d4091aAE2bE292693D864c4286522cE80b",
+      "gasLimit": "500000"
+    }
+  ]
+}

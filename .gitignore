@@ -1,0 +1,33 @@
+# Node / package managers
+node_modules/
+.pnpm-store/
+
+# Build artifacts
+.next/
+dist/
+out/
+artifacts/
+cache/
+coverage/
+typechain-types/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# CRE workflow
+bun.lock
+.cre_build_tmp*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
